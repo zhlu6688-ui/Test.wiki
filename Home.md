@@ -1,3 +1,3 @@
- Name:Astiyazh
-Last name: nemati
- Code:403320886
+Full Name: Astiyazh Nematie
+Student number: 403320886
+Subject: game development 
